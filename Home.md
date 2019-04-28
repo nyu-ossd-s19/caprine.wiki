@@ -27,6 +27,7 @@ The contributions below are a list of "contributions" that the team has made to 
    * Added a feature that makes the selected chat list color gray when the window is inactive. Based on [this issue report](https://github.com/sindresorhus/caprine/issues/702). Commits and pull request created by @rachelyhe
    * Update 4.21: changes were made so that all checks passed, made by @rachelyhe
    * Update 4.25: the PR was reviewed and a small change was suggested by @sindresorhus
+   * Update 4.28: changes were made based on the suggestions, commits made by @rachelyhe
 
 ### [Issue Report](https://github.com/sindresorhus/caprine/issues/869) | Week 11
    * Issue report created on a responsive UI problem. The team worked to document the issue. Report submitted by @rachelyhe
